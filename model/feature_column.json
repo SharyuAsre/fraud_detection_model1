@@ -1,0 +1,27 @@
+{
+  "features": [
+    "_id",
+    "transaction_amount",
+    "merchant_id",
+    "merchant_category",
+    "payment_method",
+    "customer_age",
+    "customer_gender",
+    "customer_location",
+    "device_type",
+    "is_international",
+    "account_balance_before",
+    "account_balance_after",
+    "failed_transaction_count_24h",
+    "average_transaction_amount_7d",
+    "ip_risk_score",
+    "browser_type",
+    "transaction_type",
+    "account_type",
+    "loan_active_flag",
+    "credit_score",
+    "monthly_income",
+    "previous_fraud_count",
+    "transaction_hour"
+  ]
+}
